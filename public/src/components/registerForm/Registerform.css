@@ -1,0 +1,122 @@
+.register-form-container {
+    width: 100vw;
+    margin-top: 50px;
+    background-color: rgb(240, 245, 255);
+    color: whitesmoke;
+}
+
+.form-register {
+    width: 70%;
+    height: 700px;
+    margin: 0 auto;
+    background-color: rgb(225, 235, 255);
+    border: 3px solid rgb(180, 200, 240);
+    color: rgb(40, 80, 160);
+}
+
+.form-register > div {
+    width: 100%;
+    max-height: 120px;
+    margin-bottom: 50px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+}
+
+.content1 > h2 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin: 30px 0 15px 0;
+}
+
+.content1 > p > span {
+    color: blueviolet;
+    cursor: pointer;
+}
+
+.content1 > p > span:hover {
+    text-decoration: underline;
+}
+
+.content1 > *, .content5 > * {
+    width: 100%;
+    text-align: center;
+}
+
+.content2 > button {
+    width: 250px; 
+    height: 40px; 
+    margin-right: 20px;
+    box-sizing: border-box;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.content2 > button > img {
+    width: 25px;
+    height: 25px;
+}
+
+.goo {
+    background-color: white;
+    border: 1px solid gray;
+}
+
+.goo:hover {
+    background-color: rgb(240, 240, 240);
+}
+
+.fb {
+    background-color: rgb(59, 89, 152, 0.8);
+    color: whitesmoke;
+    border: none;
+}
+
+.fb:hover {
+    background-color: rgb(59, 89, 152);
+    color: whitesmoke;
+}
+
+.content3 > label, .content4 > label, .content5 > label {
+    margin-right: 10px;
+    font-size: 1.1rem;
+}
+
+.content3 > input, .content4 > input{
+    margin-right: 30px;
+    height: 20px;
+    outline: none;
+}
+
+.content3 > input:focus, .content4 > input:focus, .content5 > input:focus {
+    border-color: rgb(80, 130, 255);
+}
+
+.content5 > label > input {
+    height: 20px;
+    width: 20px;
+}
+
+.content5 > label > input:checked {
+    accent-color: rgb(40, 80, 160);
+}
+
+.content6 > button {
+    width: 160px;
+    height: 35px;
+    cursor: pointer;
+    border-radius: 20px;
+    border: none;
+    color: rgb(40, 80, 160);
+    background-color: rgb(180, 200, 240);
+}
+
+.content6 > button:hover {
+    background-color: rgb(59, 89, 152);
+    color: whitesmoke;
+}

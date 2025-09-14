@@ -1,0 +1,153 @@
+.categories-container {
+    margin-top: 120px;
+    width: 100%;
+    height: 380px;
+    position: relative;
+    overflow: hidden;
+}
+
+.categories-title {
+    width: 100%;
+    height: 40px;
+    font-size: 1.8rem;
+    padding-left: 50px;
+    margin: 0;
+}
+
+.prev, .next {
+    height: 35px;
+    width: 35px;
+    position: absolute;
+    cursor: pointer;
+    z-index: 1;
+}
+
+/* .prev:hover, .next:hover {
+    
+} */
+
+.next {
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.prev {
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.prev > img, .next > img {
+    display: block;
+    width: 100%;
+    width: 100%;
+}
+
+.film-container {
+    display: flex;
+    width: 100%;
+    height: 300px;
+    transition: 0.5s ease;
+    flex-shrink: 0;
+}
+
+.card-film-free {
+    min-width: 180px;
+    height: 80%;
+    margin: 20px 10px;
+    transition: 0.5s;
+    cursor: pointer; 
+}
+
+.card-film-free:hover {
+    transform: translateY(-5px);
+}
+
+.card-film-free > img {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.card-film {
+    position: absolute;
+    top: -30%;
+    left: -10px;
+    display: flex;
+    background-color: rgb(112, 128, 144);
+    overflow: hidden; 
+    transition: opacity 0.4s ease, transform 0.4s ease;
+    transform-origin: center;
+    z-index: 2;
+    width: 600px;
+    height: 300px;
+    cursor: auto;
+    
+}
+
+.card-film-close {
+    opacity: 0;
+    transform: scale(0);
+    pointer-events: none;
+}
+
+.card-film-open {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.card-film-img {
+    width: 30%;
+    height: 100%;
+}
+
+.card-film-img > img {
+    width: 100%;
+    height: 100%;
+}
+
+.card-film-details {
+    width: 70%;
+    height: 50%;
+    padding: 5px 20px;
+    color: white;
+}
+
+.card-film-details > span {
+    display: block;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 5px;
+} 
+
+.card-film-details > button {
+    display: block;
+    height: 30px;
+    min-width: 100px;
+    border-radius: 50px;
+    cursor: pointer;
+    margin: 20px 0 15px 0;
+}
+
+.card-film-details > p {
+    margin-right: 30px;
+    font-size: 1rem;
+}
+
+.card-film-rating {
+    width: 70%;
+    height: 20px;
+    display: flex;
+    gap: 2px;
+}
+
+.card-film-rating > img {
+    width: 20px;
+    height: 20px;
+}
+
+.card-film-rating > span {
+    height: 20px;
+    display: block;
+    font-size: 18px;
+}

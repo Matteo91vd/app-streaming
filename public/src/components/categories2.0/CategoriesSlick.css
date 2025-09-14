@@ -1,0 +1,128 @@
+.category-container {
+  margin: 150px 0 0 0;
+  padding: 0 20px;
+  border-top: 1px solid black;
+  max-height: 400px;
+}
+
+.category-title {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: black;
+}
+
+.slider-container {
+  margin: 0 -10px; 
+  border: none;
+}
+
+.movie-slide {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.movie-card {
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background-color: #1a1a1a;
+  transition: transform 0.3s ease;
+  height: 100%;
+  margin: 0 10px;
+}
+
+.movie-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.movie-poster {
+  width: 100%;
+  aspect-ratio: 2/3;
+  object-fit: cover;
+  display: block;
+}
+
+.movie-info {
+  padding: 10px;
+}
+
+.movie-title {
+  font-size: 0.9rem;
+  margin: 0 0 5px 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: #fff;
+}
+
+.movie-details {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: #aaa;
+  margin-bottom: 5px;
+}
+
+.movie-rating {
+  font-size: 0.8rem;
+  color: #ffcc00;
+}
+
+/* .movie-card-open { regole per card con rendering condizionale non implementata
+  width: 300px;
+  min-height: 750px;
+  background-color: aquamarine;
+  position: fixed;
+  left: 0;
+  top: -400px;
+  z-index: 10;
+} */
+
+/* Override delle frecce di navigazione di Slick */
+.slick-prev, 
+.slick-next {
+  font-size: 0;
+  line-height: 0;
+  position: absolute;
+  top: 50%;
+  display: block;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  transform: translate(0, -50%);
+  cursor: pointer;
+  color: transparent;
+  border: none;
+  outline: none;
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.slick-prev:hover, 
+.slick-next:hover {
+  background: rgba(0, 0, 0, 0.8);
+}
+
+.slick-prev {
+  left: 10px;
+}
+
+.slick-next {
+  right: 10px;
+}
+
+.slick-prev:before,
+.slick-next:before {
+  font-size: 20px;
+  color: white;
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .category-title {
+    font-size: 1.2rem;
+  }
+}
